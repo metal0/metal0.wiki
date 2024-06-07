@@ -1,4 +1,2 @@
 Welcome to the metal0 wiki!
-asdasdas
-![asdasd](https://shr2.i0.tf/ad1f5afd/giphy.webp)
-![asd](https://grabify.link/EWX9EM)
+![asfasfasffasfsasffas](https://shr2.i0.tf/c1d81158/2024-06-07%2014-12-21.gif)
